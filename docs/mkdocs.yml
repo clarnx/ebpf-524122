@@ -107,6 +107,7 @@ plugins:
   # Updated/authors displayed in footer.
   # Layout is customized in overrides/partials/source-file.html.
   - git-revision-date-localized:
+      enable_parallel_processing: false
       type: timeago
   - git-authors:
       show_email_address: false
